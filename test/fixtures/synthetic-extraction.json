@@ -1,0 +1,25 @@
+{
+  "product_name": "SEA SALT PEANUTS",
+  "brand": "NIMBLO",
+  "quantity": 100,
+  "quantity_unit": "g",
+  "ingredients_raw_text": "Roasted peanuts (95%), sugar (4%), sea salt (1%).",
+  "allergens_raw": ["PEANUTS", "MILK"],
+  "additives_raw": [],
+  "labels_raw": ["Vegetarian"],
+  "claims": ["NO SUGAR"],
+  "nutrition": {
+    "basis_raw": "Per 100 g",
+    "serving_size": 25,
+    "serving_unit": "g",
+    "nutriments": [
+      {"name_raw":"Energy","unit":"kcal","per_100g":590,"per_serving":148,"rda_percent":null,"raw_values":{"per_100g":"590","per_serving":"148","rda_percent":null,"arithmetic_operator":"=="}},
+      {"name_raw":"Protein","unit":"g","per_100g":25,"per_serving":6.3,"rda_percent":null,"raw_values":{"per_100g":"25","per_serving":"6.3","rda_percent":null,"arithmetic_operator":"=="}},
+      {"name_raw":"Carbohydrate","unit":"g","per_100g":16,"per_serving":4,"rda_percent":null,"raw_values":{"per_100g":"16","per_serving":"4","rda_percent":null,"arithmetic_operator":"=="}},
+      {"name_raw":"Total sugars","unit":"g","per_100g":8,"per_serving":2,"rda_percent":null,"raw_values":{"per_100g":"8","per_serving":"2","rda_percent":null,"arithmetic_operator":"=="}},
+      {"name_raw":"Added sugars","unit":"g","per_100g":4,"per_serving":1,"rda_percent":null,"raw_values":{"per_100g":"4","per_serving":"1","rda_percent":null,"arithmetic_operator":"=="}},
+      {"name_raw":"Total fat","unit":"g","per_100g":47,"per_serving":11.8,"rda_percent":null,"raw_values":{"per_100g":"47","per_serving":"11.8","rda_percent":null,"arithmetic_operator":"=="}},
+      {"name_raw":"Sodium","unit":"mg","per_100g":400,"per_serving":100,"rda_percent":null,"raw_values":{"per_100g":"400","per_serving":"100","rda_percent":null,"arithmetic_operator":"=="}}
+    ]
+  }
+}
